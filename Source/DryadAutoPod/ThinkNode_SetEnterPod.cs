@@ -1,4 +1,5 @@
-﻿using System.Linq;
+﻿using RimWorld;
+using System.Linq;
 using Verse;
 using Verse.AI;
 
@@ -8,7 +9,7 @@ namespace Cerespirin.DryadAutoPod
 	{
 		public override ThinkResult TryIssueJobPackage(Pawn pawn, JobIssueParams jobParams)
 		{
-			if (MyGameComponent.Cached.dryadAutoPod && !pawn.mindState.returnToHealingPod && pawn.health.hediffSet.hediffs.Any(h => h.IsPermanent()))
+			if (MyGameComponent.Cached.dryadAutoPod && !pawn.mindState.returnToHealingPod && pawn.health.hediffSet.hediffs.Any(h => h.IsPermanent() || h.def == HediffDefOf.MissingBodyPart))
 			{
 				pawn.mindState.returnToHealingPod = true;
 			}
