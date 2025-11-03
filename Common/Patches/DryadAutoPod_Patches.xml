@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<Patch>
+	<Operation Class="PatchOperationInsert">
+		<xpath>Defs/ThinkTreeDef[defName="Dryad"]/thinkRoot/subNodes/li[@Class="ThinkNode_ConditionalOfPlayerFaction"]/subNodes/li[@Class="JobGiver_CreateAndEnterHealingPod"]</xpath>
+		<value>
+			<li Class="Cerespirin.DryadAutoPod.ThinkNode_SetEnterPod" />
+		</value>
+	</Operation>
+</Patch>
