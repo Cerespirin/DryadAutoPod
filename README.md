@@ -1,2 +1,2 @@
-# DryadAutoCocoon
-Dryads automatically form cocoons in response to permanent injuries.
+# Dryad Auto-Pod
+Dryads automatically form cocoons in response to infections, permanent injuries, and missing parts.
