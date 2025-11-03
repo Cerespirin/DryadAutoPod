@@ -4,8 +4,8 @@
 	<author>Cerespirin</author>
 	<packageId>Cerespirin.RimWorld.DryadAutoCocoon</packageId>
 	<modVersion>1.6.0.0</modVersion>
-	<description>Dryads automatically form cocoons in response to permanent injuries.</description>
-	<url>https://github.com/Cerespirin/DryadAutoCocoon</url>
+	<description>Dryads automatically form cocoons in response to infections, permanent injuries, and missing parts.</description>
+	<url>https://github.com/Cerespirin/DryadAutoPod</url>
 	<supportedVersions>
 		<li>1.6</li>
 	</supportedVersions>
